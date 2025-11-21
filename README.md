@@ -34,8 +34,7 @@ pip install tensorflow keras numpy matplotlib seaborn jupyter
    (no manual download required if using the Keras loader)
 
 
-# 🚀 What the Code Does
-# ---------------------
+# What the Code Does
  Inside Fashion_MNIST_CNN_final.ipynb, the pipeline is:
 
 # 1) Load data:
